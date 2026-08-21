@@ -1,0 +1,141 @@
+body {
+    background: #eef4fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+    min-height: 100vh;
+    background: #062b55;
+    color: white;
+    padding: 25px;
+}
+
+.logo {
+    font-weight: bold;
+    text-align: center;
+}
+
+.nav-link {
+    color: white;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+}
+
+.nav-link:hover {
+    background: #0d6efd;
+    border-radius: 8px;
+    color: white;
+}
+
+.active {
+    background: #0d6efd;
+    border-radius: 8px;
+}
+
+
+/* ================= HEADER ================= */
+
+.profile-card {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
+}
+
+
+/* ================= DASHBOARD CARDS ================= */
+
+.dashboard-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+}
+
+.dashboard-card h5 {
+    color: #555;
+}
+
+.dashboard-card h3 {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* ================= MAP ================= */
+
+#map {
+    height: 420px;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+
+/* ================= PROGRESS BAR ================= */
+
+.progress {
+    height: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+
+/* ================= SOS BUTTON ================= */
+
+.btn-danger {
+    padding: 18px;
+    font-size: 20px;
+    border-radius: 12px;
+}
+
+
+/* ================= SOS ALERT ================= */
+
+#sosAlert {
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 991px) {
+
+    .sidebar {
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .profile-card {
+        margin-top: 15px;
+    }
+
+    #map {
+        height: 350px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .dashboard-card {
+        padding: 15px;
+    }
+
+    #map {
+        height: 300px;
+    }
+
+}
